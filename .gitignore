@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.egg-info/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+var/
+*.db
+.DS_Store
+*.log
+*.md
+.env.*
+!README.md

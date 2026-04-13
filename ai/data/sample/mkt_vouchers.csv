@@ -1,0 +1,4 @@
+code,tier,max_uses,uses,status
+VIP300,VIP,5000,1200,active
+GOLD50,Gold,10000,9800,active
+BRONZE10,Bronze,20000,19500,active

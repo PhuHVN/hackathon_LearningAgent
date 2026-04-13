@@ -1,0 +1,3 @@
+feedback_id,customer_id,rating,text,sentiment,week
+FB-001,KH00001,1,"Giao chậm, không báo trước",negative,2026-W14
+FB-002,KH00002,5,"Ổn, đóng gói đẹp",positive,2026-W14

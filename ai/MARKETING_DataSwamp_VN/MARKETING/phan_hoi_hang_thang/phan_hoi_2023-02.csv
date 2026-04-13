@@ -1,0 +1,100 @@
+﻿feedback_id,order_code,customer_code,customer_tier,order_type,route_name,product_name,item_category,rating,feedback_text,sentiment,resolved,response_time_hours,created_at,phan_loai_nps,dap_ung_sla
+FB0000023,ORD0003386,KH00403,VIP,Express,HN - HCM,Động cơ bơm Grundfos CM5,Linh kiện máy móc,5,"Dịch vụ xuất sắc, hàng về đúng hẹn và nguyên vẹn.",positive,True,1,2023-02-26,Người ủng hộ,True
+FB0000032,ORD0003545,KH01196,Standard,Express,HCM - Los Angeles,Cáp USB-C 100W,Điện tử - Phụ kiện,3,"Trung bình, kỳ vọng cao hơn với mức phí đã trả.",neutral,True,32,2023-02-26,Trung lập,False
+FB0000050,ORD0001380,KH00526,Standard,Express,HN - Shenzhen,Dây curoa Gates 5M-1500,Linh kiện máy móc,5,"Sẽ tiếp tục sử dụng dịch vụ, rất chuyên nghiệp.",positive,True,15,2023-02-10,Người ủng hộ,True
+FB0000077,ORD0004874,KH01972,Silver,Express,HN - HCM,MacBook Air M3,Điện tử - Laptop,1,"Trải nghiệm tệ nhất, sẽ không dùng lại dịch vụ này.",negative,False,48,2023-02-01,Phản đối,False
+FB0000096,ORD0002911,KH01465,Standard,Economy,HCM - Los Angeles,Áo khoác Zara trench,Thời trang - Quần áo,2,"Hàng về trễ 1 tuần, không được cập nhật lý do.",negative,True,61,2023-02-01,Phản đối,False
+FB0000102,ORD0007019,KH01290,Standard,Standard,HCM - Tokyo,Bút máy LAMY Safari EF,Sách - Văn phòng phẩm,2,"Hàng về trễ 1 tuần, không được cập nhật lý do.",negative,True,24,2023-02-28,Phản đối,True
+FB0000211,ORD0002179,KH01300,Gold,Express,HCM - Tokyo,ASUS ZenBook 14,Điện tử - Laptop,5,"Sẽ tiếp tục sử dụng dịch vụ, rất chuyên nghiệp.",positive,True,37,2023-02-01,Người ủng hộ,False
+FB0000242,ORD0000628,KH00366,Standard,Express,HCM - Los Angeles,Board game Catan 5th Ed,Đồ chơi - Trẻ em,4,"Nhìn chung hài lòng, tracking cập nhật tốt nhưng app hơi chậm.",positive,True,18,2023-02-13,Người ủng hộ,True
+FB0000506,ORD0000567,KH01578,Standard,Standard,HCM - Shenzhen,Serum Vitamin C SkinCeuticals,Mỹ phẩm - Skincare,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,6,2023-02-12,Người ủng hộ,True
+FB0000514,ORD0007641,KH01585,Standard,Express,HCM - Shenzhen,Nike Air Max 270,Thời trang - Giày dép,3,Hàng về đúng nhưng chậm hơn 3 ngày so với hẹn.,neutral,True,10,2023-02-22,Trung lập,True
+FB0000593,ORD0000451,KH01932,Standard,Express,HCM - Los Angeles,LEGO Technic 42154 McLaren,Đồ chơi - Trẻ em,4,"Tốt, sẽ giới thiệu cho bạn bè. Cần thêm option bảo hiểm.",positive,True,52,2023-02-11,Người ủng hộ,False
+FB0000602,ORD0007381,KH00252,Silver,Express,HN - Shenzhen,Nhẫn bạc 925 Pandora Rose,Đồng hồ - Trang sức,3,"Phí phát sinh thêm không được thông báo trước, cần cải thiện.",neutral,True,5,2023-02-14,Trung lập,True
+FB0000629,ORD0002846,KH01214,Gold,Express,HN - Tokyo,Lenovo ThinkPad X1,Điện tử - Laptop,4,"Dịch vụ tốt, hàng về đúng hạn. Bao bì cần cải thiện thêm.",positive,True,44,2023-02-25,Người ủng hộ,False
+FB0000630,ORD0002463,KH00482,VIP,Express,HCM - Seoul,Chuột Logitech MX Master 3,Điện tử - Phụ kiện,5,"Giá cước hợp lý, hàng về nhanh hơn dự kiến.",positive,True,42,2023-02-17,Người ủng hộ,False
+FB0000641,ORD0002448,KH01199,Silver,Standard,HCM - Bangkok,Ốp lưng MagSafe,Điện tử - Phụ kiện,4,"Tốt, sẽ giới thiệu cho bạn bè. Cần thêm option bảo hiểm.",positive,True,4,2023-02-17,Người ủng hộ,True
+FB0000643,ORD0004318,KH01076,Gold,Express,HN - Seoul,Vòng tay leather Fossil,Đồng hồ - Trang sức,5,Hài lòng với tốc độ xử lý và thông báo tracking liên tục.,positive,True,19,2023-02-01,Người ủng hộ,True
+FB0000747,ORD0000659,KH00057,Silver,Economy,HCM - Tokyo,Giày Dr Martens 1460,Thời trang - Giày dép,5,"Giá cước hợp lý, hàng về nhanh hơn dự kiến.",positive,True,34,2023-02-27,Người ủng hộ,False
+FB0000748,ORD0005232,KH01822,VIP,Express,HCM - Tokyo,Sổ tay Moleskine Softcover A5,Sách - Văn phòng phẩm,3,Hàng về đúng nhưng chậm hơn 3 ngày so với hẹn.,neutral,False,18,2023-02-16,Trung lập,False
+FB0000792,ORD0004245,KH00575,Silver,Express,HN - HCM,Gậy leo núi Leki Micro Vario,Thể thao - Dã ngoại,3,Hàng về đúng nhưng chậm hơn 3 ngày so với hẹn.,neutral,True,72,2023-02-10,Trung lập,False
+FB0000941,ORD0004338,KH00750,Standard,Standard,HCM - Bangkok,Tẩy trang Bioderma 500ml,Mỹ phẩm - Skincare,5,"Sẽ tiếp tục sử dụng dịch vụ, rất chuyên nghiệp.",positive,True,14,2023-02-08,Người ủng hộ,True
+FB0001031,ORD0003321,KH01435,Standard,Economy,HCM - HN,Phấn nền Fenty Beauty,Mỹ phẩm - Makeup,4,"Nhìn chung hài lòng, tracking cập nhật tốt nhưng app hơi chậm.",positive,True,14,2023-02-22,Người ủng hộ,True
+FB0001040,ORD0005598,KH01750,Silver,Standard,HN - HCM,Kem dưỡng La Mer,Mỹ phẩm - Skincare,3,"Phí phát sinh thêm không được thông báo trước, cần cải thiện.",neutral,False,30,2023-02-24,Trung lập,False
+FB0001049,ORD0005279,KH01882,Silver,Economy,HCM - Los Angeles,Dây curoa Gates 5M-1500,Linh kiện máy móc,5,"Giá cước hợp lý, hàng về nhanh hơn dự kiến.",positive,True,56,2023-02-16,Người ủng hộ,False
+FB0001078,ORD0002916,KH00312,Standard,Express,HCM - HN,Xiaomi 14 Pro,Điện tử - Điện thoại,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,50,2023-02-06,Người ủng hộ,False
+FB0001115,ORD0000777,KH01191,VIP,Standard,HCM - HN,Board game Catan 5th Ed,Đồ chơi - Trẻ em,5,"Giá cước hợp lý, hàng về nhanh hơn dự kiến.",positive,True,1,2023-02-05,Người ủng hộ,True
+FB0001116,ORD0001560,KH01909,Silver,Express,HCM - HN,Vòng bi SKF 6205-2RS,Linh kiện máy móc,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,58,2023-02-09,Người ủng hộ,False
+FB0001137,ORD0005909,KH01778,Silver,Standard,HCM - Seoul,Lenovo ThinkPad X1,Điện tử - Laptop,4,"Tốt, sẽ giới thiệu cho bạn bè. Cần thêm option bảo hiểm.",positive,True,45,2023-02-23,Người ủng hộ,False
+FB0001148,ORD0005098,KH01273,Standard,Standard,HCM - Guangzhou,Mascara Lash Sensational,Mỹ phẩm - Makeup,2,Phí thực tế cao hơn báo giá ban đầu khá nhiều.,negative,False,15,2023-02-10,Phản đối,False
+FB0001188,ORD0001035,KH00744,Silver,Economy,HN - Shenzhen,Phấn nền Fenty Beauty,Mỹ phẩm - Makeup,5,"Sẽ tiếp tục sử dụng dịch vụ, rất chuyên nghiệp.",positive,True,71,2023-02-13,Người ủng hộ,False
+FB0001318,ORD0005188,KH01114,Silver,Standard,HCM - Guangzhou,Đồng hồ Seiko Presage SPB167,Đồng hồ - Trang sức,4,"Tốt, sẽ giới thiệu cho bạn bè. Cần thêm option bảo hiểm.",positive,True,39,2023-02-24,Người ủng hộ,False
+FB0001323,ORD0003669,KH01952,VIP,Standard,HN - HCM,Bình Hydro Flask 40oz,Thể thao - Dã ngoại,4,"Dịch vụ tốt, hàng về đúng hạn. Bao bì cần cải thiện thêm.",positive,True,50,2023-02-16,Người ủng hộ,False
+FB0001518,ORD0002672,KH00474,VIP,Standard,HCM - Los Angeles,Bộ nồi inox 3 đáy 5 món,Nội thất - Gia dụng,3,Dịch vụ ổn nhưng nhân viên phản hồi chậm khi hỏi tracking.,neutral,True,6,2023-02-13,Trung lập,True
+FB0001538,ORD0006935,KH00516,Silver,Standard,HCM - Los Angeles,Cushion Laneige Neo,Mỹ phẩm - Makeup,4,"Dịch vụ tốt, hàng về đúng hạn. Bao bì cần cải thiện thêm.",positive,True,65,2023-02-03,Người ủng hộ,False
+FB0001543,ORD0000736,KH01110,Silver,Standard,HN - Tokyo,Mật ong Manuka UMF15+,Thực phẩm - Đặc sản,5,"Sẽ tiếp tục sử dụng dịch vụ, rất chuyên nghiệp.",positive,True,57,2023-02-05,Người ủng hộ,False
+FB0001563,ORD0001002,KH01781,Standard,Standard,HN - HCM,Nhẫn bạc 925 Pandora Rose,Đồng hồ - Trang sức,4,"Tốt, sẽ giới thiệu cho bạn bè. Cần thêm option bảo hiểm.",positive,True,32,2023-02-18,Người ủng hộ,False
+FB0001572,ORD0001796,KH00396,Gold,Economy,HCM - Shenzhen,Sổ tay Moleskine Softcover A5,Sách - Văn phòng phẩm,3,"Phí phát sinh thêm không được thông báo trước, cần cải thiện.",neutral,True,51,2023-02-14,Trung lập,False
+FB0001584,ORD0001757,KH01957,Gold,Standard,HCM - DN,Bình Hydro Flask 40oz,Thể thao - Dã ngoại,1,"Sản phẩm bị hư hỏng khi nhận, đóng gói quá kém.",negative,False,72,2023-02-01,Phản đối,False
+FB0001603,ORD0002813,KH01099,Gold,Express,HCM - Shenzhen,Áo khoác Zara trench,Thời trang - Quần áo,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,49,2023-02-12,Người ủng hộ,False
+FB0001608,ORD0002028,KH00689,Standard,Standard,HCM - Seoul,Đồng hồ Seiko Presage SPB167,Đồng hồ - Trang sức,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,56,2023-02-03,Người ủng hộ,False
+FB0001611,ORD0007979,KH01539,Standard,Express,HN - Tokyo,Bộ nồi inox 3 đáy 5 món,Nội thất - Gia dụng,5,"Dịch vụ xuất sắc, hàng về đúng hẹn và nguyên vẹn.",positive,True,52,2023-02-16,Người ủng hộ,False
+FB0001624,ORD0005867,KH01235,Standard,Express,HCM - Bangkok,Mascara Lash Sensational,Mỹ phẩm - Makeup,4,"Tốt, sẽ giới thiệu cho bạn bè. Cần thêm option bảo hiểm.",positive,True,17,2023-02-06,Người ủng hộ,True
+FB0001705,ORD0007843,KH00354,Silver,Economy,HCM - DN,Van điện từ SMC VX2120,Linh kiện máy móc,5,"Giá cước hợp lý, hàng về nhanh hơn dự kiến.",positive,True,10,2023-02-25,Người ủng hộ,True
+FB0001798,ORD0002147,KH01492,Silver,Standard,HN - Shenzhen,Giày Dr Martens 1460,Thời trang - Giày dép,5,"Sẽ tiếp tục sử dụng dịch vụ, rất chuyên nghiệp.",positive,True,44,2023-02-08,Người ủng hộ,False
+FB0001813,ORD0000049,KH01231,Gold,Economy,HN - Guangzhou,Giày chạy Brooks Ghost 15,Thể thao - Dã ngoại,4,"Nhìn chung hài lòng, tracking cập nhật tốt nhưng app hơi chậm.",positive,True,45,2023-02-17,Người ủng hộ,False
+FB0001902,ORD0001318,KH00615,VIP,Express,HCM - Seoul,Kem dưỡng La Mer,Mỹ phẩm - Skincare,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,34,2023-02-24,Người ủng hộ,False
+FB0001913,ORD0001371,KH00260,Silver,Standard,HN - HCM,Xe đạp Giant trẻ em 20,Đồ chơi - Trẻ em,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,12,2023-02-19,Người ủng hộ,True
+FB0001998,ORD0007007,KH01724,Silver,Economy,HN - HCM,Bảng mắt Urban Decay Naked,Mỹ phẩm - Makeup,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,57,2023-02-23,Người ủng hộ,False
+FB0002016,ORD0000485,KH01769,Silver,Economy,HCM - Shenzhen,Mật ong Manuka UMF15+,Thực phẩm - Đặc sản,5,"Giá cước hợp lý, hàng về nhanh hơn dự kiến.",positive,True,29,2023-02-21,Người ủng hộ,False
+FB0002069,ORD0001776,KH01422,Standard,Standard,HN - Seoul,Adidas Ultraboost 22,Thời trang - Giày dép,5,"Giá cước hợp lý, hàng về nhanh hơn dự kiến.",positive,True,70,2023-02-13,Người ủng hộ,False
+FB0002132,ORD0004872,KH01165,Standard,Standard,HCM - Tokyo,Samsung Galaxy S24,Điện tử - Điện thoại,5,"Dịch vụ xuất sắc, hàng về đúng hẹn và nguyên vẹn.",positive,True,3,2023-02-08,Người ủng hộ,True
+FB0002169,ORD0004016,KH01425,Silver,Express,HCM - Bangkok,Samsung Galaxy S24,Điện tử - Điện thoại,2,"Nhân viên hỗ trợ phản hồi chậm, phải nhắn nhiều lần.",negative,True,22,2023-02-02,Phản đối,True
+FB0002235,ORD0003227,KH01302,Silver,Standard,HCM - Tokyo,Bộ lọc khí FESTO LFR,Linh kiện máy móc,3,Dịch vụ ổn nhưng nhân viên phản hồi chậm khi hỏi tracking.,neutral,True,23,2023-02-24,Trung lập,True
+FB0002310,ORD0001530,KH01026,VIP,Express,HCM - Bangkok,Chuột Logitech MX Master 3,Điện tử - Phụ kiện,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,10,2023-02-02,Người ủng hộ,True
+FB0002462,ORD0001918,KH01077,Standard,Express,HCM - DN,Phấn nền Fenty Beauty,Mỹ phẩm - Makeup,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,55,2023-02-03,Người ủng hộ,False
+FB0002486,ORD0007531,KH00946,Standard,Standard,HN - Shenzhen,HP Spectre x360,Điện tử - Laptop,5,"Giá cước hợp lý, hàng về nhanh hơn dự kiến.",positive,True,47,2023-02-04,Người ủng hộ,False
+FB0002489,ORD0006261,KH01038,Standard,Express,HCM - Shenzhen,Van điện từ SMC VX2120,Linh kiện máy móc,5,Hài lòng với tốc độ xử lý và thông báo tracking liên tục.,positive,True,11,2023-02-28,Người ủng hộ,True
+FB0002511,ORD0005690,KH00651,Standard,Standard,HCM - DN,Vivo X100,Điện tử - Điện thoại,4,"Hàng về an toàn, phí cước ổn. Thời gian xử lý hơi lâu hơn mong đợi.",positive,True,71,2023-02-26,Người ủng hộ,False
+FB0002514,ORD0004103,KH00676,Gold,Express,HCM - Seoul,HP Spectre x360,Điện tử - Laptop,3,"Trung bình, kỳ vọng cao hơn với mức phí đã trả.",neutral,True,60,2023-02-10,Trung lập,False
+FB0002536,ORD0002650,KH01849,Silver,Standard,HN - Seoul,Lều cắm trại 4 người,Thể thao - Dã ngoại,4,"Nhìn chung hài lòng, tracking cập nhật tốt nhưng app hơi chậm.",positive,True,38,2023-02-09,Người ủng hộ,False
+FB0002601,ORD0006829,KH01267,Silver,Economy,HCM - Tokyo,Bảng mắt Urban Decay Naked,Mỹ phẩm - Makeup,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,70,2023-02-06,Người ủng hộ,False
+FB0002604,ORD0005819,KH01812,Gold,Economy,HN - Guangzhou,Hạt óc chó Mỹ 1kg,Thực phẩm - Đặc sản,5,"Dịch vụ xuất sắc, hàng về đúng hẹn và nguyên vẹn.",positive,True,8,2023-02-25,Người ủng hộ,True
+FB0002607,ORD0007847,KH01602,Standard,Economy,HCM - Seoul,HP Spectre x360,Điện tử - Laptop,3,Hàng về đúng nhưng chậm hơn 3 ngày so với hẹn.,neutral,False,21,2023-02-13,Trung lập,False
+FB0002778,ORD0001735,KH01273,Standard,Standard,HCM - HN,Mật ong Manuka UMF15+,Thực phẩm - Đặc sản,1,"Sản phẩm bị hư hỏng khi nhận, đóng gói quá kém.",negative,False,60,2023-02-26,Phản đối,False
+FB0002818,ORD0001618,KH00659,Standard,Express,HCM - Bangkok,Xiaomi 14 Pro,Điện tử - Điện thoại,5,"Sẽ tiếp tục sử dụng dịch vụ, rất chuyên nghiệp.",positive,True,13,2023-02-07,Người ủng hộ,True
+FB0002827,ORD0002949,KH01170,Silver,Standard,HCM - Los Angeles,Áo hoodie Uniqlo fleece,Thời trang - Quần áo,3,Hàng về đúng nhưng chậm hơn 3 ngày so với hẹn.,neutral,True,28,2023-02-03,Trung lập,False
+FB0002839,ORD0003832,KH01435,Standard,Express,HCM - Los Angeles,Bảng mắt Urban Decay Naked,Mỹ phẩm - Makeup,4,"Tốt, sẽ giới thiệu cho bạn bè. Cần thêm option bảo hiểm.",positive,True,53,2023-02-12,Người ủng hộ,False
+FB0002880,ORD0004240,KH00870,Standard,Standard,HCM - HN,MacBook Air M3,Điện tử - Laptop,5,"Dịch vụ xuất sắc, hàng về đúng hẹn và nguyên vẹn.",positive,True,9,2023-02-05,Người ủng hộ,True
+FB0002889,ORD0003997,KH00257,Standard,Express,HCM - Guangzhou,Dây curoa Gates 5M-1500,Linh kiện máy móc,4,"Dịch vụ tốt, hàng về đúng hạn. Bao bì cần cải thiện thêm.",positive,True,21,2023-02-04,Người ủng hộ,True
+FB0002924,ORD0006400,KH00660,Gold,Standard,HCM - Guangzhou,Máy pha cà phê Delonghi,Nội thất - Gia dụng,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,32,2023-02-04,Người ủng hộ,False
+FB0002943,ORD0001224,KH01487,Silver,Express,HCM - DN,Hạt óc chó Mỹ 1kg,Thực phẩm - Đặc sản,2,"Nhân viên hỗ trợ phản hồi chậm, phải nhắn nhiều lần.",negative,False,32,2023-02-16,Phản đối,False
+FB0002947,ORD0002805,KH01260,Silver,Standard,HCM - Shenzhen,Dao rọc giấy Stanley,Sách - Văn phòng phẩm,3,"Trung bình, kỳ vọng cao hơn với mức phí đã trả.",neutral,True,38,2023-02-18,Trung lập,False
+FB0002974,ORD0007363,KH01397,Standard,Standard,HCM - Guangzhou,Động cơ bơm Grundfos CM5,Linh kiện máy móc,5,"Sẽ tiếp tục sử dụng dịch vụ, rất chuyên nghiệp.",positive,True,72,2023-02-18,Người ủng hộ,False
+FB0002980,ORD0007415,KH01102,Standard,Standard,HN - Shenzhen,Áo sơ mi Oxford trắng,Thời trang - Quần áo,5,"Dịch vụ xuất sắc, hàng về đúng hẹn và nguyên vẹn.",positive,True,48,2023-02-26,Người ủng hộ,False
+FB0003045,ORD0000388,KH01590,Gold,Standard,HCM - Los Angeles,Váy maxi boho,Thời trang - Quần áo,4,"Hàng về an toàn, phí cước ổn. Thời gian xử lý hơi lâu hơn mong đợi.",positive,True,40,2023-02-25,Người ủng hộ,False
+FB0003081,ORD0001707,KH01561,Gold,Express,HCM - Bangkok,Áo hoodie Uniqlo fleece,Thời trang - Quần áo,5,"Dịch vụ xuất sắc, hàng về đúng hẹn và nguyên vẹn.",positive,True,12,2023-02-01,Người ủng hộ,True
+FB0003099,ORD0001246,KH01891,Gold,Economy,HCM - Seoul,Máy pha cà phê Delonghi,Nội thất - Gia dụng,5,"Giá cước hợp lý, hàng về nhanh hơn dự kiến.",positive,True,6,2023-02-10,Người ủng hộ,True
+FB0003206,ORD0002971,KH01460,Standard,Standard,HN - Guangzhou,Xiaomi 14 Pro,Điện tử - Điện thoại,5,"Dịch vụ xuất sắc, hàng về đúng hẹn và nguyên vẹn.",positive,True,20,2023-02-06,Người ủng hộ,True
+FB0003215,ORD0000622,KH00258,VIP,Standard,HCM - Seoul,MacBook Air M3,Điện tử - Laptop,4,"Hàng về an toàn, phí cước ổn. Thời gian xử lý hơi lâu hơn mong đợi.",positive,True,50,2023-02-05,Người ủng hộ,False
+FB0003245,ORD0004612,KH00157,Standard,Standard,HCM - HN,Vợt cầu lông Yonex Astrox 99,Thể thao - Dã ngoại,4,"Nhìn chung hài lòng, tracking cập nhật tốt nhưng app hơi chậm.",positive,True,38,2023-02-12,Người ủng hộ,False
+FB0003248,ORD0002433,KH00377,Standard,Economy,HN - HCM,Máy pha cà phê Delonghi,Nội thất - Gia dụng,4,"Tốt, sẽ giới thiệu cho bạn bè. Cần thêm option bảo hiểm.",positive,True,24,2023-02-08,Người ủng hộ,True
+FB0003296,ORD0007737,KH01657,Standard,Standard,HN - Tokyo,Nhẫn bạc 925 Pandora Rose,Đồng hồ - Trang sức,2,Phí thực tế cao hơn báo giá ban đầu khá nhiều.,negative,True,33,2023-02-09,Phản đối,False
+FB0003370,ORD0003645,KH00046,Silver,Express,HN - HCM,Bảng mắt Urban Decay Naked,Mỹ phẩm - Makeup,2,"Đóng gói sơ sài, góc hộp bị móp. May mà hàng không hỏng.",negative,True,32,2023-02-19,Phản đối,False
+FB0003411,ORD0006943,KH01002,Gold,Standard,HCM - Guangzhou,Trà xanh Matcha Nhật 100g,Thực phẩm - Đặc sản,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,53,2023-02-09,Người ủng hộ,False
+FB0003450,ORD0003121,KH01235,Standard,Standard,HN - Shenzhen,Vivo X100,Điện tử - Điện thoại,5,"Giá cước hợp lý, hàng về nhanh hơn dự kiến.",positive,True,70,2023-02-28,Người ủng hộ,False
+FB0003464,ORD0006640,KH01312,Silver,Economy,HCM - Guangzhou,Bộ marker Copic 36 màu,Sách - Văn phòng phẩm,4,"Hàng về an toàn, phí cước ổn. Thời gian xử lý hơi lâu hơn mong đợi.",positive,True,20,2023-02-11,Người ủng hộ,True
+FB0003472,ORD0002960,KH00998,Silver,Economy,HCM - DN,Xe đạp Giant trẻ em 20,Đồ chơi - Trẻ em,5,"Giá cước hợp lý, hàng về nhanh hơn dự kiến.",positive,True,65,2023-02-01,Người ủng hộ,False
+FB0003521,ORD0005758,KH01341,Gold,Economy,HN - HCM,Hạt óc chó Mỹ 1kg,Thực phẩm - Đặc sản,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,1,2023-02-21,Người ủng hộ,True
+FB0003562,ORD0005750,KH00554,Standard,Standard,HN - Guangzhou,Nước hoa hồng SK-II,Mỹ phẩm - Skincare,3,Dịch vụ ổn nhưng nhân viên phản hồi chậm khi hỏi tracking.,neutral,False,64,2023-02-24,Trung lập,False
+FB0003665,ORD0005967,KH00777,VIP,Express,HN - HCM,Board game Catan 5th Ed,Đồ chơi - Trẻ em,3,Hàng về đúng nhưng chậm hơn 3 ngày so với hẹn.,neutral,True,64,2023-02-07,Trung lập,False
+FB0003742,ORD0000636,KH01414,Standard,Standard,HCM - Bangkok,Áo khoác Zara trench,Thời trang - Quần áo,4,"Hàng về an toàn, phí cước ổn. Thời gian xử lý hơi lâu hơn mong đợi.",positive,True,27,2023-02-06,Người ủng hộ,False
+FB0003763,ORD0000145,KH01587,Silver,Express,HCM - Seoul,Dây chuyền vàng 14K 40cm,Đồng hồ - Trang sức,4,"Dịch vụ tốt, hàng về đúng hạn. Bao bì cần cải thiện thêm.",positive,True,2,2023-02-11,Người ủng hộ,True
+FB0003765,ORD0001886,KH00199,Gold,Express,HCM - HN,Son MAC Ruby Woo,Mỹ phẩm - Makeup,5,Hài lòng với tốc độ xử lý và thông báo tracking liên tục.,positive,True,19,2023-02-18,Người ủng hộ,True
+FB0003850,ORD0003822,KH00296,Standard,Standard,HN - Shenzhen,AirPods Pro 2,Điện tử - Phụ kiện,4,"Tốt, sẽ giới thiệu cho bạn bè. Cần thêm option bảo hiểm.",positive,True,24,2023-02-27,Người ủng hộ,True
+FB0003865,ORD0007167,KH00576,Standard,Express,HCM - Tokyo,Phấn nền Fenty Beauty,Mỹ phẩm - Makeup,4,"Dịch vụ tốt, hàng về đúng hạn. Bao bì cần cải thiện thêm.",positive,True,26,2023-02-24,Người ủng hộ,False
+FB0003923,ORD0003544,KH00462,VIP,Economy,HCM - Bangkok,Búp bê Barbie Dreamhouse,Đồ chơi - Trẻ em,4,"Dịch vụ tốt, hàng về đúng hạn. Bao bì cần cải thiện thêm.",positive,True,9,2023-02-12,Người ủng hộ,True
+FB0003927,ORD0003172,KH00486,Standard,Express,HN - HCM,ASUS ZenBook 14,Điện tử - Laptop,5,"Nhân viên hỗ trợ nhiệt tình, đóng gói rất kỹ.",positive,True,65,2023-02-24,Người ủng hộ,False
+FB0003936,ORD0003292,KH00133,Standard,Economy,HN - Seoul,Bàn phím Keychron K2,Điện tử - Phụ kiện,4,"Nhìn chung hài lòng, tracking cập nhật tốt nhưng app hơi chậm.",positive,True,16,2023-02-13,Người ủng hộ,True
+FB0003969,ORD0005853,KH00707,Silver,Economy,HN - Tokyo,Đồng hồ Seiko Presage SPB167,Đồng hồ - Trang sức,5,"Giá cước hợp lý, hàng về nhanh hơn dự kiến.",positive,True,14,2023-02-05,Người ủng hộ,True
+FB0004001,ORD0004625,KH01948,Silver,Economy,HN - Tokyo,Nồi chiên Philips HD9252,Nội thất - Gia dụng,3,"Trung bình, kỳ vọng cao hơn với mức phí đã trả.",neutral,True,17,2023-02-26,Trung lập,True
